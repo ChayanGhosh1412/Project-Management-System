@@ -162,9 +162,19 @@ javac Main.java
 java Main
 ```
 
-or execute the generated executable.
+or execute the generated executable
 
 ---
+
+## Login Credentials
+
+Since this project does not use a database, a default administrator account has been provided for demonstration purposes.
+
+| Username | Password |
+|----------|----------|
+| **admin** | **admin** |
+
+Use the above credentials to log in to the Project Management System.
 
 # Screenshots
 
