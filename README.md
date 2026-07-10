@@ -196,7 +196,3 @@ screenshots/
 ---
 
 
-
-# 📄 License
-
-This project is developed for academic purposes as part of the **Object-Oriented Software Systems (OOSS)** course.
