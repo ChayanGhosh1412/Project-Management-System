@@ -178,11 +178,6 @@ Use the above credentials to log in to the Project Management System.
 
 # Screenshots
 
-You can place screenshots inside a folder named:
-
-```
-screenshots/
-```
 **Login**
 
 <img width="602" height="482" alt="image" src="https://github.com/user-attachments/assets/470c785a-1b96-4447-8515-7c01de352548" />
