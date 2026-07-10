@@ -183,18 +183,34 @@ You can place screenshots inside a folder named:
 ```
 screenshots/
 ```
+**Login**
 
-Example:
+<img width="602" height="482" alt="image" src="https://github.com/user-attachments/assets/470c785a-1b96-4447-8515-7c01de352548" />
 
-```
-screenshots/
-    login.png
-    dashboard.png
-    employee.png
-    project.png
-    billing.png
-    issue.png
-```
+**Dashboard**
+<img width="1356" height="857" alt="image" src="https://github.com/user-attachments/assets/e3628b07-ce9f-4e00-8950-a6459cce2b13" />
+
+**Employee**
+<img width="1351" height="761" alt="image" src="https://github.com/user-attachments/assets/ab5e7a20-ea7e-4142-8503-2d7228a37511" />
+
+**Client**
+<img width="1918" height="916" alt="image" src="https://github.com/user-attachments/assets/c7d08418-937d-4a1e-b624-0cb16d7cea95" />
+
+**Project** 
+<img width="1917" height="908" alt="image" src="https://github.com/user-attachments/assets/19c01089-aeb1-4456-b3b8-05ad348927ed" />
+
+**Assignment**
+<img width="1918" height="926" alt="image" src="https://github.com/user-attachments/assets/4801f7b1-76c5-47e1-9b3d-fcb46c4af534" />
+
+**Issue Tracker**
+<img width="1918" height="911" alt="image" src="https://github.com/user-attachments/assets/642459f0-9b67-4337-a30c-6a917cf31605" />
+
+**Billing**
+<img width="1917" height="912" alt="image" src="https://github.com/user-attachments/assets/5767b962-fa4a-4eca-a6d9-05a07fe62aa0" />
+
+**Feedback**
+<img width="1918" height="905" alt="image" src="https://github.com/user-attachments/assets/08583ce3-69f1-404f-8e4d-412ed4b3b2b0" />
+
 
 
 # UML Diagram
